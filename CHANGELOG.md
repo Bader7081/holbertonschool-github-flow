@@ -1,6 +1,6 @@
 \## v1.1.0
 
-\- Added updates to the introduction and history documents to document project background and milestones.
+\- Updated the introduction and history documentation to record project progress and milestones.
 
-\- Resolved the merge conflict in docs/collaboration.md and aligned the collaboration guidelines.
+\- Resolved the merge conflict in docs/collaboration.md and finalized the collaboration guidelines.
 
