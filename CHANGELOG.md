@@ -1,4 +1,4 @@
-\## Unreleased
+\## v1.1.0
 
 \- Added updates to the introduction and history documents to document project background and milestones.
 
